@@ -1,0 +1,74 @@
+fraction_indirect_cost_EPC: 0.14
+fraction_owners_cost: 0.07
+fraction_interest_during_construction: 0.064
+Q_FOAK: 0.001 #Mt
+Q_NOAK: 1000 # Mt
+discount_rate: 0.08
+fraction_fixed_operating_cost: 0.07
+annual_operating_hours: 8000 # hr/y
+Annual_CO2_prod_plant: 1000 # ton/year
+n_plate_per_contactor: 30
+installed_factor_fan: 0.61
+v_purge: 0.0706 # m/s
+### Fixed economical parameters (With uncertinty)
+sorbent_cost: 7.6
+sorbent_lifetime: 3
+elec_price: 0.1 # $/kWh
+heat_price: 0.05
+project_cont: 0.35
+process_cont: 0.2
+learning_rate: 0.14
+spec_emissions_N2: 0.2 # kgCO2/kgN2
+CO2_intensity_grid_US: 0.099 #kg_CO2_equivalent/Mj for US grid mix from Young's et. al
+CO2_intensity_grid_Iceland: 0.0055 #kg_CO2_equivalent/Mj for US grid mix from Bardow et. al
+CO2_intensity_grid_China: 0.15 #kg_CO2_equivalent/Mj for US grid mix from Young's et. al
+CO2_intensity_grid_Australia: 0.135 #kg_CO2_equivalent/Mj for US grid mix from Young's et. al
+CO2_intensity_grid_Oman: 0.123 #kg_CO2_equivalent/Mj for US grid mix from Young's et. al
+### Membrane parameters
+Membrane_area_cost: 100 # $/m2
+membrane_lifetime: 5 # years
+Spec_cost_VP: 870 # $/kw
+Spec_cost_compressor: 1000 # $/kw
+inst_factor_mem: 1
+
+# Chemical Engineering Plant Cost Index 
+CEPCI_2001: 394
+CEPCI_2013: 567
+CEPCI_2014: 576.1
+CEPCI_2016: 541.7
+CEPCI_2022: 813
+CEPCI_2024: 798.8
+
+direct_cost_valve: 6000
+
+### cost_parameters
+
+# Equipments
+direct_cost_per_valve: 6000  # Euro per valve from Subraveti et al 
+cost_per_kw_compressor: 1000  # $/kW  
+cost_per_kw_vacuum_pump: 870  # $/kW
+cost_per_kw_fan: 1000  # $/kW
+efficiency_blower: 0.5  # 0.5 from Young et al. (One earth)
+efficiency_turbine: 0.75
+efficiency_vacuum_pump: 0.7 # from Stampi-Bombelli
+inst_factor_fan: 0.61  # from Zanco et al. 2021
+inst_factor_vessel: 0.62  # from Zanco et al. 2021
+inst_factor_HX: 0.61   # from Zanco et al. 2021
+inst_factor_VP: 0.12   # from Zanco et al. 2021
+inst_factor_contactor: 0.50 # from Zanco et al. 2021
+rho_vessel_material: 7850  # kg/m3 cement steel
+n_plates_per_contactor: 30
+
+# lifetimes 
+Plant_lifetime: 25  # y # From International Agency (IEA) Report 
+lifetime_sorbent: 3  # years from Young et. al 
+
+# Utility prices 
+cost_electricity: 0.1  # $/kWh  NB 0.1
+cost_heat: 0.05 # $/kg, equivalent of electricity prices considering conversion rate / 0.024  # $/kWh
+cost_water: 0.000045  # euro/kg from Subraveti et al
+cost_N2: 0.11  # $/kg
+
+# Sorbent prices 
+cost_sorbent: 7.6 # $/kg from Young et. al # $/kg  1.16 for Leonzio
+Euro_to_USD: 1.16
